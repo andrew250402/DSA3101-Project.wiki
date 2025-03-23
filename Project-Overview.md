@@ -1,5 +1,9 @@
 Welcome to the DSA3101-Project wiki!
 
-# Testing
+# Objective
 
-# Edited
+# Problem Statement
+
+# Industry Context
+
+# Why It's a Problem
