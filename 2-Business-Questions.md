@@ -72,11 +72,11 @@ Figure A4.1: Comparison of Total Profit and Customer Lifetime Value (CLV) Across
 
 
 ## 2. What strategies can we implement to optimise marketing campaigns in real-time?
-**Data and Analysis:** We created an algorithm to identify the best advertising platform for customers based on their digital usage patterns and delivery rates on different platforms. For new customers, all advertising platforms are recommended initially, but their preferences can be narrowed down and optimised as more data is collected.
+**Data and Analysis:** Our analysis revealed that some customers were not receptive to various advertising platforms such as direct mail, email, SMS or push notifications, so we created an algorithm to identify the best advertising platform for existing customers based on their real-time digital usage patterns and advertisement delivery rates. 
 
-**Key Insight:** Customers may not be receptive to certain methods of outreach such as direct mail, email, SMS or push notifications, and advertising using all possible channels increases the cost of campaigns unnecessarily. So, with more customer data, we can dynamically adjust campaign parameters to suit their preferences. 
+**Key Insight:** Among all instances of customers who received advertising campaigns through various channels, 100% of customers were not receptive to direct mail, 2% were not receptive to email, 7.9% of customers were not receptive to mobile app notifications while 0.7% of customers were not receptive to SMS. 
 
-**Business Impact:** Optimised marketing means that advertisements reach customers through their preferred channels, resulting in higher engagement and conversion rates. By quickly adapting to customers’ changing behaviour, banks can also better respond to shifting market trends.
+**Business Impact:** It is more cost-effective to market to customers through their preferred advertising channels instead of all marketing channels, especially if advertisements are recurring. Customers will feel less advertisement fatigue, resulting in better engagement and conversion rates.
 
 
 
