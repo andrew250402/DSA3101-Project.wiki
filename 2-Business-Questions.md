@@ -43,11 +43,11 @@ Figure A3.1: Comparison of Product Usage across Clusters
 Figure A4.1: Comparison of Total Profit and Customer Lifetime Value (CLV) Across Marketing Campaigns
 </p>
 
-**Data and Analysis:** To evaluate campaign performance, we developed metrics such as engagement score, conversion rate, total profit, and customer lifetime value (CLV) from each campaign. A correlation matrix helped visualise the effect on business outcomes. 
+**Data and Analysis:** To evaluate campaign performance, we developed metrics such as engagement score, conversion rate, total profit, and customer lifetime value (CLV) from each campaign. We then used cluster and correlation matrix to identify patterns. 
 
-**Key Insight:** From Figure A4.1, Wealth Management Campaign for the Retired returned the highest profit, while Credit Card Campaign for Young Professionals achieved the highest average CLV. Correlation analysis revealed that engagement score is weakly or negatively correlated with total profit or conversion rate respectively, suggesting high engagement may not have meaningful returns. 
+**Key Insight:** From Figure A4.1, Wealth Management for Retired returned the highest profit, while Credit Card Campaign for Young Professionals achieved the highest average CLV, but showed lower profit. Correlation analysis revealed that average CLV is weakly correlated with total profit (0.16%), indicating lower volume or higher campaign costs. Engagement score has an even lower correlation of 0.006%, showing resource inefficiencies. 
 
-**Business Impact:** Marketing efforts should prioritise conversion strategies and high CLV targeting over pure engagement, and allocate more resources to higher performing campaigns. Campaigns with high engagement but low conversions show resource misallocation and more investigation into engagement metrics may be required to see where they are inadequate.
+**Business Impact:** Banks should prioritise high CLV targeting over pure engagement and allocate more resources to higher performing campaigns. Campaigns with high engagement but low conversions show resource misallocation and more investigation into engagement metrics may be required to see where they are inadequate.
 
 
 
