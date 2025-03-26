@@ -1,3 +1,5 @@
-# Summary
+# Conclusion
+Banks can enhance efficiency by adopting real-time customer segmentation via Incremental PCA and BIRCH, enabling tailored financial strategies like low-risk retirement, credit rewards and exclusive wealth-building. Prioritising high-CLV campaigns retirement wealth, credit cards and personalised engagement optimises budget allocation, reduces costs and boosts conversions through dynamic, data-driven insights.
 
-# Future Work
+# Next Steps
+To future-proof our solutions, banks could conduct A/B tests on how receptive each segment is to different timings and delivery channels to dynamically adapt strategies. Additionally, retraining segmentation models using real-time transaction data ensures our approach is capable of capturing future trends. Differential privacy measures can be explored to protect customers’ personal data. These adaptive strategies improve campaign relevance and accuracy, sustaining higher engagement, lower attrition, and segmentation that evolves with customer behaviour and market shifts while maintaining data privacy.
