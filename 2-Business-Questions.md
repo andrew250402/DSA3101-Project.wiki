@@ -47,7 +47,7 @@ Figure A4.1: Comparison of Total Profit and Customer Lifetime Value (CLV) Across
 
 **Key Insight:** From Figure A4.1, Wealth Management for Retired returned the highest profit, while Credit Card Campaign for Young Professionals achieved the highest average CLV, but showed lower profit. Correlation analysis revealed that average CLV is weakly correlated with total profit (0.16%), indicating lower volume or higher campaign costs. Engagement score has an even lower correlation of 0.006%, showing resource inefficiencies. 
 
-**Business Impact:** Banks should prioritise high CLV targeting over pure engagement and allocate more resources to higher performing campaigns. Campaigns with high engagement but low conversions show resource misallocation and more investigation into engagement metrics may be required to see where they are inadequate.
+**Business Impact:** Banks should prioritise targeting high CLV segments over pure engagement, and aim to reduce high campaign costs where necessary. Campaigns with high engagement but low conversions may require investigation into engagement metrics to see where they are inadequate. Redirecting resources into higher performing campaigns with stronger profits or CLV can likely improve ROI.
 
 
 
