@@ -9,7 +9,7 @@
 
 ## 2. What factors are most strongly correlated with customer engagement in marketing campaigns?
 ![Figure A2.1: Comparison of Conversion Rate across all product types](https://i.imgur.com/pQiG7fF.jpeg)
-	      	     Figure A2.1: Comparison of Conversion Rate across all product types
+Figure A2.1: Comparison of Conversion Rate across all product types
 
 **Data and Analysis:** We assessed engagement metrics (conversion, open, and click-through rates) across four key factors: channel, product type, day of the week, and customer clusters. Beyond evaluating these factors individually, their combined impact was also analysed to gain deeper insights into engagement patterns.
 
