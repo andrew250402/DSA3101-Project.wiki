@@ -1,6 +1,6 @@
-# Subgroup A: Customer Segmentation and Behavior Analysis
+# Subgroup A: Customer Segmentation and Behaviour Analysis
 
-## 1. How can we segment customers effectively based on their banking behavior and preferences?
+## 1. How can we segment customers effectively based on their banking behaviour and preferences?
 **Data and Analysis:** To segment customers, we leveraged K-Means and Hierarchical Clustering to group people with similar profiles and characteristics. For existing customers, we included their transaction history and digital usage patterns to refine our segmentation. 
 
 **Key Insight:** Both K-Means and Hierarchical Clustering produced four clusters for new customers, while existing customers formed three clusters. Hierarchical Clustering was chosen for both new and existing customers due to its clearer separation, better interpretability, and slight robustness to outliers.
@@ -38,7 +38,7 @@
 
 **Business Impact:** By providing tailored marketing experiences to customers, we can allocate advertising resources more efficiently while reducing marketing fatigue, increasing customer satisfaction. In fast-changing industries like banking, this offers banks a competitive advantage to offering promotions and minimising churn.
 
-# Subgroup B: Personalization and Campaign Optimisation
+# Subgroup B: Personalisation and Campaign Optimisation
 
 ## 1. How can we predict individual customer preferences and needs for marketing purposes?
 **Data and Analysis:** We analysed customer demographics, spending habits, and product ownership. We used the Apriori algorithm to identify frequently purchased product combinations. We then built a model to estimate the likelihood of customers adopting new products by using a specialised Random Forest approach and fine-tuning it for the best results.
@@ -47,21 +47,21 @@
 
 **Business Impact:** Implementing a recommendation system based on these insights allows the bank to deliver personalised product offers, increasing adoption rates and customer satisfaction while enhancing CLV and revenue growth.
 
-## 2. What strategies can we implement to optimize marketing campaigns in real-time?
+## 2. What strategies can we implement to optimise marketing campaigns in real-time?
 **Data and Analysis**: We created an algorithm to identify the best advertising platform for customers based on their digital usage patterns and delivery rates on different platforms. For new customers, all advertising platforms are recommended initially, but their preferences can be narrowed down and optimised as more data is collected.
 
 **Key Insight:** Customers may not be receptive to certain methods of outreach such as direct mail, email, SMS or push notifications, and advertising using all possible channels increases the cost of campaigns unnecessarily. So, with more customer data, we can dynamically adjust campaign parameters to suit their preferences. 
 
 **Business Impact:** Optimised marketing means that advertisements reach customers through their preferred channels, resulting in higher engagement and conversion rates. By quickly adapting to customers’ changing behaviour, banks can also better respond to shifting market trends.
 
-## 3. How can we measure and maximize the return on investment (ROI) for personalized marketing efforts?
+## 3. How can we measure and maximise the return on investment (ROI) for personalised marketing efforts?
 **Data and Analysis:** We used historical campaign data and engineered features like CLV and ROI to build a predictive model. Given the small dataset, we chose Gradient Boosting Regressor, which improves predictions by learning from mistakes. We fine-tuned the model using GridSearchCV to enhance performance.
 
 **Key Insight:** Campaign cost, conversion rate and CLV were the three strongest predictors of ROI. Campaigns successfully targeting high-value customers consistently yielded higher returns compared to others.
 
 **Business Impact:** Banks can focus on high-value customers and high-performing products. Predicting the impact of campaigns and reallocating budget accordingly allows for streamlining efforts on underperforming segments.
 
-## 4. How can we balance personalization with cost-effectiveness in marketing campaigns?
+## 4. How can we balance personalisation with cost-effectiveness in marketing campaigns?
 **Data and Analysis:** Each campaign was personalised based on customer segmentation clusters, recommended product, and campaign type. A personalisation score was assigned using these three factors, and ROI was used as a measure of cost-effectiveness. Correlation analysis and scatter plots were used to evaluate the relationship between personalisation score and ROI across different segments and campaign types.
 
 **Key Insight:** Higher personalisation scores generally led to higher ROI, but this trend is not always consistent. Notably, young professionals exhibited the strongest correlation between personalisation and ROI.
