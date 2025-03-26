@@ -1,5 +1,5 @@
 - [1. Project Overview](Project-Overview)
 - [2. Business Questions](Business-Questions)
-- [3. Insights and Business Impacts](Insights-and-Business-Impact)
+- [3. Insights and Business Impact](Insights-and-Business-Impact)
 - [4. Recommendations](Recommendations)
-- [5. Conclusion and Next Steps](Conlusion-and-Next-Steps)
+- [5. Conclusion and Next Steps](Conclusion-and-Next-Steps)
