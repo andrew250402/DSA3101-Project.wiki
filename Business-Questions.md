@@ -8,7 +8,9 @@
 **Business Impact:** Since each customer segment has unique goals, we can better tailor marketing campaigns and products accordingly to attract customers and retain existing ones. This helps to drive customer engagement and ROI. For the rest of the project, we will use the cluster with 3 segments (existing customers).
 
 ## 2. What factors are most strongly correlated with customer engagement in marketing campaigns?
-	      	      Figure A2.1: Comparison of Conversion Rate across all product types
+![Figure A2.1: Comparison of Conversion Rate across all product types](https://i.imgur.com/pQiG7fF.jpeg)
+	      	     Figure A2.1: Comparison of Conversion Rate across all product types
+
 **Data and Analysis:** We assessed engagement metrics (conversion, open, and click-through rates) across four key factors: channel, product type, day of the week, and customer clusters. Beyond evaluating these factors individually, their combined impact was also analysed to gain deeper insights into engagement patterns.
 
 **Key Insight:** Channels and product type have the strongest influence on engagement. SMS campaigns see peak conversions on Mondays, while Mobile App Notifications generate higher open and click-through rates on Thursdays. Mortgage and Savings Accounts campaigns lead in conversions.
@@ -16,7 +18,9 @@
 **Business Impact:** To maximise efficiency, banks should prioritise SMS campaigns on Mondays for higher conversions and mobile notifications on Thursday for engagement. As for products, Mortgage and Savings Accounts should be marketing priorities. We should also emphasise channel and product-focused engagement efforts more than cluster-based and day-specific strategies.
 
 ## 3. How do customer behaviours vary across different segments?
-	      	      Figure A3.1: Comparison of Product Usage across Clusters
+![Figure A3.1: Comparison of Product Usage across Clusters](https://i.imgur.com/ylWUgEL.jpeg)
+	      	     Figure A3.1: Comparison of Product Usage across Clusters
+
 **Data and Analysis:** We used data visualisation to analyse product usage, transaction history, and digital engagement across customer segments.
 
 **Key Insight:** Conservative savers, the segment with the highest average age, exhibited low investment engagement. High-value customers had the highest transaction volumes, credit card usage, mortgage adoption, and investment engagement, with the longest digital sessions. Everyday spenders, the largest segment, actively used credit cards with moderate financial engagement and preferred app over mobile.
@@ -24,7 +28,9 @@
 **Business Impact:** For conservative savers, we recommend retirement-focused, low-risk investments with personalised advice to build trust. For high-value customers, offering wealth-building premium services like exclusive credit card perks, personalised investment opportunities and digital services can increase adoption of high-value services. Lastly, for everyday spenders, targeted credit card promotions like cashback can boost transaction volumes and optimising mobile platforms to improve engagement.
 
 ## 4. What are the key performance indicators (KPIs) for assessing the success of marketing campaigns?
-	      	      Figure A4.1: Comparison of Total profit and Customer Lifetime Value (CLV) Across Marketing Campaigns
+![Figure A4.1: Comparison of Total profit and Customer Lifetime Value (CLV) Across Marketing Campaigns](https://i.imgur.com/LyetAgJ.jpeg)
+	      	     Figure A4.1: Comparison of Total profit and Customer Lifetime Value (CLV) Across Marketing Campaigns
+
 **Data and Analysis:** To evaluate campaign performance, we developed metrics such as engagement score, conversion rate, total profit, and customer lifetime value (CLV) from each campaign. A correlation matrix helped visualise the effect on business outcomes. 
 
 **Key Insight:** From Figure A4.1, Wealth Management Campaign for the Retired returned the highest profit, while Credit Card Campaign for Young Professionals achieved the highest average CLV. Correlation analysis revealed that engagement score is weakly or negatively correlated with total profit or conversion rate respectively, suggesting high engagement may not have meaningful returns. 
