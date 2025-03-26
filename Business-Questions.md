@@ -21,7 +21,7 @@
 
 **Key Insight:** Conservative savers, the segment with the highest average age, exhibited low investment engagement. High-value customers had the highest transaction volumes, credit card usage, mortgage adoption, and investment engagement, with the longest digital sessions. Everyday spenders, the largest segment, actively used credit cards with moderate financial engagement and preferred app over mobile.
 
-**Business Impact:** For conservative savers, we recommend retirement-focused, low-risk investments with personalised advice to build trust. For high-value customers, offering wealth-building premium services like exclusive credit card perks, personalised investment opportunities and digital services can increase adoption of high-value services. Lastly, for everyday spenders, targeted credit card promotions like cashback can boost transaction volumes, and optimising mobile platforms to improve engagement.
+**Business Impact:** For conservative savers, we recommend retirement-focused, low-risk investments with personalised advice to build trust. For high-value customers, offering wealth-building premium services like exclusive credit card perks, personalised investment opportunities and digital services can increase adoption of high-value services. Lastly, for everyday spenders, targeted credit card promotions like cashback can boost transaction volumes and optimising mobile platforms to improve engagement.
 
 ## 4. What are the key performance indicators (KPIs) for assessing the success of marketing campaigns?
 	      	      Figure A4.1: Comparison of Total profit and Customer Lifetime Value (CLV) Across Marketing Campaigns
@@ -48,7 +48,7 @@
 **Business Impact:** Implementing a recommendation system based on these insights allows the bank to deliver personalised product offers, increasing adoption rates and customer satisfaction while enhancing CLV and revenue growth.
 
 ## 2. What strategies can we implement to optimise marketing campaigns in real-time?
-**Data and Analysis**: We created an algorithm to identify the best advertising platform for customers based on their digital usage patterns and delivery rates on different platforms. For new customers, all advertising platforms are recommended initially, but their preferences can be narrowed down and optimised as more data is collected.
+**Data and Analysis:** We created an algorithm to identify the best advertising platform for customers based on their digital usage patterns and delivery rates on different platforms. For new customers, all advertising platforms are recommended initially, but their preferences can be narrowed down and optimised as more data is collected.
 
 **Key Insight:** Customers may not be receptive to certain methods of outreach such as direct mail, email, SMS or push notifications, and advertising using all possible channels increases the cost of campaigns unnecessarily. So, with more customer data, we can dynamically adjust campaign parameters to suit their preferences. 
 
