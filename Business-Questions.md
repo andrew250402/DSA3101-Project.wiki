@@ -38,9 +38,9 @@ Figure A3.1: Comparison of Product Usage across Clusters
 
 
 ## 4. What are the key performance indicators (KPIs) for assessing the success of marketing campaigns?
-![Figure A4.1: Comparison of Total profit and Customer Lifetime Value (CLV) Across Marketing Campaigns](https://i.imgur.com/LyetAgJ.jpeg)
+![Figure A4.1: Comparison of Total Profit and Customer Lifetime Value (CLV) Across Marketing Campaigns](https://i.imgur.com/LyetAgJ.jpeg)
 <p align="center">
-Figure A4.1: Comparison of Total profit and Customer Lifetime Value (CLV) Across Marketing Campaigns
+Figure A4.1: Comparison of Total Profit and Customer Lifetime Value (CLV) Across Marketing Campaigns
 </p>
 
 **Data and Analysis:** To evaluate campaign performance, we developed metrics such as engagement score, conversion rate, total profit, and customer lifetime value (CLV) from each campaign. A correlation matrix helped visualise the effect on business outcomes. 
